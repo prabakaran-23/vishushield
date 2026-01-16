@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyTitle>VisuShield - Intelligent Screen Privacy Protection</AssemblyTitle>
+    <AssemblyDescription>Protects confidential information during screen sharing by blurring everything except selected applications</AssemblyDescription>
+    <AssemblyCompany>VisuShield</AssemblyCompany>
+    <AssemblyProduct>VisuShield</AssemblyProduct>
+    <AssemblyCopyright>Copyright © 2024</AssemblyCopyright>
+    <AssemblyVersion>2.0.0.0</AssemblyVersion>
+    <FileVersion>2.0.0.0</FileVersion>
+  </PropertyGroup>
+
+
+</Project>

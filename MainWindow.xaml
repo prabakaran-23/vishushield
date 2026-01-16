@@ -1,0 +1,13 @@
+<Window x:Class="VisuShield.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VisuShield" 
+        Height="1" 
+        Width="1"
+        WindowStyle="None"
+        ShowInTaskbar="False"
+        Visibility="Hidden">
+    <Grid>
+        <!-- This window is hidden and only used for message handling -->
+    </Grid>
+</Window>

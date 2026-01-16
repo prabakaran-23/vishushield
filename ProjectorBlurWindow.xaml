@@ -1,0 +1,32 @@
+<Window x:Class="VisuShield.ProjectorBlurWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VisuShield Projector Blur"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        IsHitTestVisible="False"
+        ShowInTaskbar="False"
+        WindowState="Normal"
+        WindowStartupLocation="Manual">
+    
+    <Grid>
+        <!-- High-performance blur background -->
+        <Rectangle Fill="#E0000000">
+            <Rectangle.Effect>
+                <BlurEffect Radius="20" RenderingBias="Performance"/>
+            </Rectangle.Effect>
+        </Rectangle>
+        
+        <!-- Additional overlay for better privacy -->
+        <Rectangle Fill="#80000000" Opacity="0.7"/>
+        
+        <!-- Optional: Add a subtle pattern for better privacy -->
+        <Rectangle Fill="#40000000" Opacity="0.3">
+            <Rectangle.Effect>
+                <BlurEffect Radius="8" RenderingBias="Performance"/>
+            </Rectangle.Effect>
+        </Rectangle>
+    </Grid>
+</Window>

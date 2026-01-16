@@ -1,0 +1,73 @@
+<Window x:Class="VisuShield.TrayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VisuShield" 
+        Height="120" 
+        Width="300"
+        WindowStyle="SingleBorderWindow"
+        ResizeMode="NoResize"
+        WindowStartupLocation="Manual"
+        Topmost="False"
+        ShowInTaskbar="True"
+        Left="10"
+        Top="10">
+    
+    <Grid Background="#FF2C2C2C">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#FF2196F3" Padding="8">
+            <TextBlock Text="VisuShield - Projector Privacy Protection" 
+                      Foreground="White" 
+                      FontWeight="SemiBold"
+                      FontSize="12"/>
+        </Border>
+        
+        <!-- Status -->
+        <StackPanel Grid.Row="1" Margin="8" VerticalAlignment="Center">
+            <TextBlock x:Name="StatusText" 
+                      Text="Status: Projector Disconnected" 
+                      Foreground="#FFCCCCCC" 
+                      FontSize="11"
+                      Margin="0,0,0,4"/>
+            
+            <TextBlock x:Name="AppText" 
+                      Text="Protected App: None" 
+                      Foreground="#FFCCCCCC" 
+                      FontSize="10"/>
+        </StackPanel>
+        
+        <!-- Buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" 
+                   HorizontalAlignment="Center" 
+                   Margin="8">
+            <Button x:Name="ConfigureButton" 
+                   Content="Configure" 
+                   Width="70" 
+                   Height="25" 
+                   FontSize="10"
+                   Margin="2"
+                   Click="ConfigureButton_Click"/>
+            
+            <Button x:Name="BlurToggleButton" 
+                   Content="Enable Blur" 
+                   Width="70" 
+                   Height="25" 
+                   FontSize="10"
+                   Margin="2"
+                   Click="BlurToggleButton_Click"/>
+            
+            <Button x:Name="ForceProjectorButton" 
+                   Content="Force Projector" 
+                   Width="80" 
+                   Height="25" 
+                   FontSize="10"
+                   Margin="2"
+                   Click="ForceProjectorButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
